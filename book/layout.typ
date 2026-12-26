@@ -8,11 +8,11 @@
 #let rule() = line(length: 100%, stroke: .65pt + rgb("#c9cfdf"))
 #let label(words) = text(font: sans, weight: "bold", size: 8.8pt, tracking: 1.1pt, words)
 #let sun(size) = box(width: size, height: size, baseline: 11%)[#circle(radius: size / 2, fill: drop)]
-#set document(title: "The Blood Guide", author: "Anomaly", description: "Anomaly’s guide to the Blood programming language")
+#set document(title: "Blood Guide", author: "Anomaly", description: "Anomaly’s guide to the Blood programming language")
 #set page(paper: "us-letter", margin: (x: 64pt, top: 65pt, bottom: 62pt),
   header: [
     #set text(fill: night)
-    #sun(9pt) #h(3pt) #label("THE BLOOD GUIDE") #h(1fr) #label("BLOOD 0.0.24")
+    #sun(9pt) #h(3pt) #label("BLOOD GUIDE") #h(1fr) #label("BLOOD 0.0.24")
     #v(-4pt)
     #rule()
   ],

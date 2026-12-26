@@ -24,7 +24,7 @@ Commit and push, build from that commit, and then run this in `~/src/firstpair`:
 ```sh
 publish_blood_guide() {
   npm run library:publish -- "$HOME/src/blood-guide" \
-    --title "The Blood Guide" \
+    --title "Blood Guide" \
     --kicker "Fourteen cards from the compiler" \
     --accent "#b01e2e" \
     --source "https://github.com/firstpair/blood-guide" \
