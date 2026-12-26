@@ -1,4 +1,4 @@
-# The Blood Guide on First Pair
+# Blood Guide on First Pair
 
 slug: blood-guide
 shelf: programming

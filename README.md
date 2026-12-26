@@ -1,4 +1,4 @@
-# The Blood Guide, a First Pair edition
+# Blood Guide, a First Pair edition
 
 Anomaly's guide to the [Blood](https://github.com/anomalyco/blood) programming language, made into a book by [First Pair Press](https://firstpair.press). It has the fourteen cards of `blood guide` as they were in Blood 0.0.24, the two pages that the command writes itself, and the list of Blood's own packages.
 

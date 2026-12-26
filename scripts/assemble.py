@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Put The Blood Guide together from Anomaly's cards: python3 scripts/assemble.py
+"""Put Blood Guide together from Anomaly's cards: python3 scripts/assemble.py
 
 Reads upstream/ and book/opening.md, and writes build/blood-guide.md. The words of the cards stay as they are.
 What changes is listed in book/opening.md, and the last step checks that nothing else did."""
