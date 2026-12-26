@@ -1,0 +1,8 @@
+The Blood Guide
+Copyright (c) 2026 Anomaly, under the MIT License. See LICENSE-Blood.
+
+This edition reproduces docs/guide and pkg/README.md of anomalyco/blood at
+41b020de0f8213cccfbd1d538d937ca0eb4b9c1a (v0.0.24), and the text that
+compiler/drive/cli_guide.blood prints, with links adapted for standalone
+reading. First Pair Press wrote "About this edition" and isn't affiliated
+with Anomaly.

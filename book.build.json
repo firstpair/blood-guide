@@ -1,0 +1,29 @@
+{
+  "$schema": "../firstpair/publishing/book.build.schema.json",
+  "schemaVersion": 1,
+  "bookRoot": "book",
+  "manuscript": "build/blood-guide.md",
+  "metadata": "metadata.yaml",
+  "css": "book/reader.css",
+  "headboardImage": "cover/blood-guide-headboard.png",
+  "stem": "blood-guide",
+  "version": { "source": "literal", "value": "1.0.0" },
+  "edition": "full",
+  "dist": "dist",
+  "buildDir": "build",
+  "primaryFormat": "typst",
+  "mobi": false,
+  "pandoc": { "reader": "gfm", "tocDepth": 2, "numberSections": false },
+  "pdf": {
+    "coverImage": "cover/blood-guide-cover.png",
+    "coverWidth": "7.333333in",
+    "coverHeight": "11in",
+    "args": ["--template=book/layout.typ"]
+  },
+  "epub": {
+    "args": ["--epub-cover-image", "${repoRoot}/cover/blood-guide-cover.png"],
+    "imprint": { "publisher": "First Pair Press", "publisherUrl": "https://firstpair.press" }
+  },
+  "html": { "splitLevel": 1 },
+  "hooks": { "prepare": "python3 scripts/assemble.py" }
+}
