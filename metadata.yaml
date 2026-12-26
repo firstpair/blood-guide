@@ -7,4 +7,5 @@ publisher: First Pair Press
 rights: Copyright 2026 Anomaly. MIT License.
 cover_image: cover/blood-guide-cover.png
 headboard_image: cover/blood-guide-headboard.png
+headboard_layout: banner
 description: Anomaly’s own guide to Blood 0.0.24, in fourteen short cards. See who owns a value after a call, how a test swaps the real file system for one in memory, and which everyday calls quietly copy your data. With the signatures of the everyday standard library and a list of Blood’s own packages.
